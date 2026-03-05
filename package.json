@@ -68,7 +68,7 @@
     "vaul": "^1.1.2"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "1.16.2",
+    "@opennextjs/cloudflare": "1.17.1",
     "@tailwindcss/postcss": "^4.1.6",
     "@types/aos": "3.0.7",
     "@types/chance": "1.1.6",
