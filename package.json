@@ -17,7 +17,7 @@
     "ingest:pdfs:update": "sh scripts/ingest-pdfs.sh --mode update"
   },
   "dependencies": {
-    "@clerk/nextjs": "6.37.1",
+    "@clerk/nextjs": "6.39.3",
     "@iconify/react": "4.1.1",
     "@radix-ui/react-accordion": "^1.2.12",
     "@radix-ui/react-avatar": "^1.1.10",
